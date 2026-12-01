@@ -1,0 +1,6 @@
+package printf
+
+sourcedir = "src"
+modules = Printf, Main
+main = Main
+executable = printf-demo
